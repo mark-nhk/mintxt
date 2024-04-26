@@ -220,7 +220,7 @@ export const ButtonItems = [
     title: "Decrease",
     onClickButton: (data: StoreTypes) => {
       if (data.fontSize > 0.5) {
-        data.setFontSize(Number(data.fontSize - 0.5));
+        data.setFontSize(Number(data.fontSize - 0.25));
       }
     },
   },
@@ -228,7 +228,7 @@ export const ButtonItems = [
     icon: <MdOutlineTextIncrease size={20} />,
     title: "Increase",
     onClickButton: (data: StoreTypes) => {
-      data.setFontSize(Number(data.fontSize + 0.5));
+      data.setFontSize(Number(data.fontSize + 0.25));
     },
   },
 ];
